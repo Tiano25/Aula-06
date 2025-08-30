@@ -1,0 +1,49 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+
+html{
+    font-family: "Montserrat", sans-serif;
+
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    padding: 20px;
+
+}
+
+
+.container-img img{
+    display: flex;
+    justify-content: center;
+}
+
+img {
+
+    border-radius: 0 15px 0px 15px;
+    
+
+}
+
+.container-tempo li{
+
+    padding: 15px;
+    width: fit-content;
+}
+
+
+.container-ingredientes li {
+
+display: flex;
+align-items: center;
+list-style: none;
+
+
+}
